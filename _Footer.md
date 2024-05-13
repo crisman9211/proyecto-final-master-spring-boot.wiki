@@ -1,0 +1,1 @@
+[Versión final de documento de arquitectura de Proyecto final](https://github.com/crisman9211/proyecto-final-master-spring-boot/blob/main/lib/Architecture-Technical-Proposal-Full-Paper.pdf)
